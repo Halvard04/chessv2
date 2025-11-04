@@ -1,4 +1,3 @@
-import './App.css';
 import Tile from './Tile';
 
 function Row() {

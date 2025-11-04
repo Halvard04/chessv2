@@ -1,0 +1,29 @@
+#Board {
+    border-style: double;
+    border-width: 6px;
+    display:flex;
+    flex-wrap: wrap;
+    width: 850px;
+    height: 850px;
+    background-color: brown;
+    align-items: center;
+}
+
+.Tile {
+    border-style: solid;
+    width: 100px;
+    height: 100px;
+}
+
+.Black {
+    background-color: black;
+}
+
+.White {
+    background-color: white;
+}
+
+p {
+    font-size: x-large;
+    color: blue;
+}
